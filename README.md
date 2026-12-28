@@ -56,7 +56,15 @@ A demanda vive de pico emocional. Fora do pico, cai para um fio e não sustenta 
 ## Estrutura do repositório
 
 - `README.md` -> este modelo
+- `index.html` -> página de vendas de exemplo (DNA Rubro-Negro), única e offline
 - `testes/<nome-do-teste>/` -> uma pasta por oferta testada, com criativo, números e veredito (validou ou matou)
+
+## Exemplo prático: DNA Rubro-Negro
+
+Aplicação real do modelo no nicho de torcida: certificado personalizado de Flamenguista Raiz, funil de quiz e oferta com gamificação.
+
+- Página de vendas: `index.html`
+- Criativos, textos dos anúncios e materiais de contexto: [Google Drive](https://drive.google.com/drive/folders/1URIlsb3lJul2FIUKGBk-ir6LLXaw2-gU?usp=sharing)
 
 ## Relação com o negócio principal
 
